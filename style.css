@@ -1,0 +1,108 @@
+@font-face {
+    font-family: popo;
+    src: url(src/sf-pro-display_semibold.woff2);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, Roboto;
+}
+
+html,body{
+    height: 100%;
+    width: 100;
+    padding: 10px;
+    
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.left{
+    height: 100%;
+    width: 100%;
+    background-color: #fac50a;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    
+}
+
+.right{
+    height: 100%;
+    width: 60%;
+    background-color: #fae7b4;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+#logo{
+    height: 60px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.content{
+    position: absolute;
+    top: 28%;
+    left: 6%;
+}
+
+#upper-heading{
+    font-size: 20px;
+    letter-spacing: 7px;
+}
+
+#heading{
+    font-size: 130px;
+    margin-top: 20px;
+    font-weight: 700;
+    
+}
+
+p{
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+#pikachu{
+    position: absolute;
+    top: 15%;
+    left: 45%;
+    height: 75%;
+}
+
+#low-heading{
+    margin-top: 30px;
+    font-family: popo;
+    font-size: 20px;
+}
+
+#ham{
+    height: 45px;
+    position: absolute;
+    left: 94%;
+    top: 35px;
+}
+
+#slider{
+    height: 200px;
+    position: absolute;
+    left: 92.5%;
+    top: 41%;
+}
+
+#ball{
+    position: absolute;
+    height: 250px;
+    top: 78%;
+    left: 8%;
+    opacity: 0.4;
+}
